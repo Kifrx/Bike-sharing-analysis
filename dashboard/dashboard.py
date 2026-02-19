@@ -10,8 +10,8 @@ st.set_page_config(page_title="Bike Sharing Dashboard", layout="wide")
 # Load Data 
 @st.cache_data
 def load_data():
-    day_df = pd.read_csv("day_data.csv")
-    hour_df = pd.read_csv("hour_data.csv")
+    day_df = pd.read_csv("dashboard/day_data.csv")
+    hour_df = pd.read_csv("dashboard/hour_data.csv")
 
     day_df["date"] = pd.to_datetime(day_df["date"])
     hour_df["date"] = pd.to_datetime(hour_df["date"])
